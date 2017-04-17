@@ -7,3 +7,7 @@
 提交
 
 `git push origin dev`
+
+查看当前分支
+
+`git branch`
