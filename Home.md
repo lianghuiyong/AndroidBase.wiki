@@ -18,7 +18,7 @@ error
 
 # 页面嵌套
 ```xml
- <ScrollView
+    <ScrollView
         android:fillViewport="true"
         android:scrollbars="none">
 
