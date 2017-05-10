@@ -44,16 +44,14 @@ error
             app:tabGravity="fill"
             app:tabMode="fixed"
             app:tabSelectedTextColor="@color/sel_blue"
-            app:tabTextColor="@color/sel_blue">
-        </android.support.design.widget.TabLayout>
+            app:tabTextColor="@color/sel_blue"/>
 
         <android.support.v4.view.ViewPager
             android:id="@+id/viewPager"
             android:layout_width="match_parent"
             android:layout_height="0dp"
             android:layout_weight="1"
-            android:scrollbars="none">
-        </android.support.v4.view.ViewPager>
+            android:scrollbars="none"/>
 ```
 
 ```java
