@@ -18,8 +18,6 @@ error
 
 # 页面嵌套
 
-* 滑动模式: app:tabMode="scrollable"
-
 ```xml
     <ScrollView
         android:fillViewport="true"
@@ -37,6 +35,8 @@ error
 ```
 
 # TabLayout+ViewPager
+
+* 滑动模式: app:tabMode="scrollable"
 
 ```xml
         <android.support.design.widget.TabLayout
