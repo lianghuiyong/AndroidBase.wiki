@@ -17,6 +17,9 @@ error
 @Inject 标注类型必须为实体类
 
 # 页面嵌套
+
+* 滑动模式: app:tabMode="scrollable"
+
 ```xml
     <ScrollView
         android:fillViewport="true"
