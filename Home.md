@@ -19,7 +19,7 @@ error
 # 页面嵌套
 
 ```xml
-    <ScrollView
+    <android.support.v4.widget.NestedScrollView
         android:fillViewport="true"
         android:scrollbars="none">
 
@@ -31,7 +31,7 @@ error
             <android.support.v7.widget.RecyclerView
                 android:nestedScrollingEnabled="false"/>
         </LinearLayout>
-    </ScrollView>
+    </android.support.v4.widget.NestedScrollView>
 ```
 
 # TabLayout+ViewPager
