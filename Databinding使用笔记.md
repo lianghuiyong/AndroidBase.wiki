@@ -1,0 +1,1 @@
+android:text='@{"事项编号："+item.SXBH}'
