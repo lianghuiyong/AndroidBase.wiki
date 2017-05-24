@@ -192,16 +192,13 @@ error
         <LinearLayout
             android:layout_width="match_parent"
             android:layout_height="match_parent"
-            android:orientation="vertical"
             app:layout_behavior="@string/appbar_scrolling_view_behavior">
 
             <android.support.v4.widget.NestedScrollView
                 android:layout_width="match_parent"
                 android:layout_height="match_parent"
-                android:background="@android:color/white"
-                app:layout_behavior="@string/appbar_scrolling_view_behavior">
+                android:background="@android:color/white">
 
-                <--! 内容页面-->
                 <WebView
                     android:id="@+id/webView"
                     android:layout_width="match_parent"
