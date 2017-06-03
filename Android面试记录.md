@@ -1,0 +1,1 @@
+安卓进程间通信方式：Intent、AIDL、广播、socket、content provide
