@@ -6,4 +6,4 @@ Intent、AIDL、广播、socket、content provide
 
 二、测试想法，定位是否是内存泄露导致。（Activity、流媒体、图片、静态变量等导致的内存泄露问题）
 
-## Activity生命周期：
+## 线程通信，同步和锁的差异性，锁的方式
