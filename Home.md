@@ -19,13 +19,17 @@ error
 
 @Inject 标注类型必须为实体类
 
+# RecyclerView
+### 隐藏滑动到边界阴影
+`android:overScrollMode="never"`
+
 ### 横向
 ```
     LinearLayoutManager layoutManager = new LinearLayoutManager(getContext());
     layoutManager.setOrientation(LinearLayoutManager.HORIZONTAL);
 ```
 
-# 页面嵌套
+### 页面嵌套
 
 ```xml
     <android.support.v4.widget.NestedScrollView
