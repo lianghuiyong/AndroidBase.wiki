@@ -69,6 +69,20 @@ error
             android:layout_weight="1"
             android:scrollbars="none"/>
 ```
+```java
+        //tabLayout.setupWithViewPager(viewPager);
+
+        //设置自定义视图
+        /*for (int i = 0; i < tabLayout.getTabCount(); i++) {
+            TabLayout.Tab tab = tabLayout.getTabAt(i);
+            tab.setCustomView(adapter.getTabView(i));
+        }*/
+        for (int i = 0; i < 3; i++) {
+            TabLayout.Tab tab = tabLayout.newTab();
+            tab.setCustomView(adapter.getTabView(i));
+            tabLayout.addTab(tab);
+        }
+```
 
 ```java
         viewPager.setAdapter(new FragmentPagerAdapter(getSupportFragmentManager()) {
