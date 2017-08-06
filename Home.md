@@ -31,6 +31,11 @@ error
 
 ### 页面嵌套
 
+#### RefreshLayout + ScrollView + RecyclerView
+````
+recyclerView.setHasFixedSize(false);
+````
+#### ScrollView + RecyclerView
 ```xml
     <android.support.v4.widget.NestedScrollView
         android:fillViewport="true"
